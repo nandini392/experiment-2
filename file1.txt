@@ -1,3 +1,6 @@
 welcome to mgit
 welcome to mgit
 this is my exp2
+dev1 is working on file
+hello from dev1
+welcome to mgit
